@@ -6,6 +6,12 @@ Echtzeitstrategie fürs Handy. Hier liegt die jeweils neueste fertige Fassung de
 
 Am iPhone: Seite in Safari öffnen, „Teilen“, „Zum Home-Bildschirm“, dann über das neue Symbol starten. Nötig ist mindestens iOS 16.4. Nach dem ersten Laden läuft das Spiel ohne Internet.
 
+Gut zu wissen:
+
+- Das Handy quer halten und die Ausrichtungssperre ausschalten. Ist der Stummschalter an, ist auch das Spiel stumm.
+- Neue Fassungen holt sich das Spiel selbst, sobald es mit Internet gestartet wird.
+- Die Spielstände liegen nur auf dem Gerät. Wer das Symbol löscht, löscht auch sie. Vorher lassen sie sich im Spiel unter „Optionen“, „Spielstand“ sichern.
+
 Was hier liegt:
 
 - `stand`: Nummer, Name und Prüfsumme der neuesten Fassung, unterschrieben. Die Android-App nimmt nur an, was zur Unterschrift passt.
