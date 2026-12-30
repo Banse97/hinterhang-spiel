@@ -26,3 +26,37 @@ THE SOFTWARE.
 
 Oberflächenfotos und Himmel: Poly Haven, https://polyhaven.com, Lizenz CC0
 Grundkörper der Soldaten: Human Base Meshes, Blender Studio, https://download.blender.org, Lizenz CC0
+Geräusche: Aufnahmen von Freesound und OpenGameArt, alle Lizenz CC0:
+  Firing 25mm from LAVS during training, qubodup, https://freesound.org/s/162262/
+  Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac, qubodup, https://freesound.org/s/160355/
+  Tanks Shooting.flac, qubodup, https://freesound.org/s/189344/
+  K-55 Artillery.flac, qubodup, https://freesound.org/s/184365/
+  Artillery Gunfire, qubodup, https://freesound.org/s/239137/
+  mortar line.wav, greenbastardd, https://freesound.org/s/240567/
+  rpg launcher  three shots.wav, klangfabrik, https://freesound.org/s/249298/
+  bgm-71_tow_missile_launch_1_no_echo.flac, qubodup, https://freesound.org/s/67543/
+  S16-24 Hand grenade; 3 explosions.wav, craigsmith, https://freesound.org/s/674893/
+  Real explosions Real gunshots.wav, The_Sound_Side, https://freesound.org/s/262436/
+  Explosive 1 v1 [DOD 130303].flac, qubodup, https://freesound.org/s/182432/
+  Explosion, qubodup, https://freesound.org/s/182429/
+  S18-01 Incoming shells; explosions.wav, craigsmith, https://freesound.org/s/674897/
+  S18-07 Medium distant explosions; cluster.wav, craigsmith, https://freesound.org/s/674900/
+  S20-12 Distant cannon fire.wav, craigsmith, https://freesound.org/s/675613/
+  S20-02 Rifle ricochets.wav, craigsmith, https://freesound.org/s/675955/
+  Rolling thunder closer rain drops ms 77mel 190903.flac, TRP, https://freesound.org/s/574386/
+  Some_Thunders.flac, Samot_Ekschotz, https://freesound.org/s/375999/
+  Driving Tank Engine.flac, qubodup, https://freesound.org/s/187676/
+  t26_moving_01.wav, greatmganga, https://freesound.org/s/329800/
+  Truck Engine Idle Loops.flac, qubodup, https://freesound.org/s/187564/
+  R03-02-Helicopter Flying in Place.wav, craigsmith, https://freesound.org/s/479511/
+  120mm Mortar Shell Shot 2, qubodup, https://freesound.org/s/854478/
+  Barrett M82A1 Sniper Shot from Wooden Platform Hanging from Metal Chains 6, qubodup, https://freesound.org/s/855597/
+  Man screaming.wav, Archeos, https://freesound.org/s/325548/
+  male scream pain torture.wav, martian, https://freesound.org/s/530471/
+  Wounded man scream, joseppujol, https://freesound.org/s/221544/
+  male pain sound effects.wav, rockittt, https://freesound.org/s/442288/
+  Male Screams [1], marc3122, https://freesound.org/s/556976/
+  Medium Male Pain Grunts, unfa, https://freesound.org/s/610998/
+  Man pain moans, Lord_Bennelengtone, https://freesound.org/s/867172/
+  Man final pain moan, Lord_Bennelengtone, https://freesound.org/s/867174/
+  The Free Firearm Sound Library, Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney, https://opengameart.org/content/the-free-firearm-sound-library
